@@ -6,4 +6,4 @@
   * Session
   * Cookie
   * Folders
-  * Files
+  * [Files](https://github.com/ejiek/WebTest/wiki/PHP:-Files)
